@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700" role="img" aria-labelledby="t d" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <title id="t">뱅크웨어글로벌 찾아오시는 길 약도</title>
+  <desc id="d">시청역 10번 출구 북서쪽에 뱅크웨어글로벌이 있습니다.</desc>
+  <rect width="900" height="700" fill="#E9F0F8"/>
+  <path d="M440 105 L700 90 L694 262 L475 252 L430 185 Z" fill="#CFE3D6"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linejoin="round">
+    <path d="M-20 662 L176 600 L379 541 L448 512 L568 464 L656 424 L728 362"/>
+    <path d="M730 -20 L738 112 L734 344 L720 400 L650 720"/>
+  </g>
+  <path d="M-20 662 L176 600 L379 541 L448 512 L568 464 L656 424 L720 368 L816 256 L920 190" fill="none" stroke="#24A148" stroke-width="5"/>
+  <path d="M448 512 L568 464 L656 424 L720 368" fill="none" stroke="#24A148" stroke-width="18" stroke-linejoin="round"/>
+  <path d="M730 -20 L738 112 L734 344 L720 400 L650 720" fill="none" stroke="#1B3F94" stroke-width="5"/>
+  <path d="M738 112 L734 344" fill="none" stroke="#1B3F94" stroke-width="18"/>
+  <g font-size="16" fill="#3D526E">
+    <text transform="translate(195 644) rotate(-16)">서소문로</text>
+    <text transform="translate(728 575) rotate(-77)">세종대로</text>
+  </g>
+  <g fill="#6E86A6"><circle cx="195" cy="192" r="5"/><circle cx="344" cy="150" r="5"/><circle cx="426" cy="384" r="5"/><circle cx="94" cy="424" r="5"/><circle cx="500" cy="566" r="5"/><circle cx="586" cy="610" r="5"/><circle cx="820" cy="101" r="5"/></g>
+  <g font-size="17" fill="#243B5A" text-anchor="middle">
+    <text x="195" y="218">이화여자고등학교</text>
+    <text x="344" y="134">국립정동극장</text>
+    <text x="426" y="368">서울시립미술관</text>
+    <text x="94" y="408">덕수궁롯데캐슬</text>
+    <text x="500" y="592">신한은행</text>
+    <text x="565" y="636">삼성본관빌딩</text>
+    <text x="820" y="128">서울특별시청</text>
+    <text x="568" y="183" font-size="20" font-weight="700" fill="#2E5A41">덕수궁</text>
+  </g>
+  <g font-weight="700" text-anchor="middle">
+    <rect x="754" y="154" width="140" height="38" rx="5" fill="#1B3F94"/>
+    <text x="824" y="179" font-size="15" fill="#FFFFFF">시청역 · 1호선</text>
+    <rect x="516" y="496" width="140" height="38" rx="5" fill="#187A35"/>
+    <text x="586" y="521" font-size="15" fill="#FFFFFF">시청역 · 2호선</text>
+    <circle cx="616" cy="405" r="13" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="2"/><text x="616" y="410" font-size="13" fill="#0B2A5B">11</text><circle cx="664" cy="384" r="13" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="2"/><text x="664" y="389" font-size="13" fill="#0B2A5B">12</text><circle cx="699" cy="340" r="13" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="2"/><text x="699" y="345" font-size="13" fill="#0B2A5B">1</text><circle cx="692" cy="440" r="13" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="2"/><text x="692" y="445" font-size="13" fill="#0B2A5B">8</text><circle cx="466" cy="542" r="13" fill="#FFFFFF" stroke="#0B2A5B" stroke-width="2"/><text x="466" y="547" font-size="13" fill="#0B2A5B">9</text><circle cx="447" cy="474" r="18" fill="#0B2A5B" stroke="#0B2A5B" stroke-width="2"/><text x="447" y="480" font-size="17" fill="#FFFFFF">10</text>
+  </g>
+  <path d="M269 416 C269 416 239 380 239 358 A30 30 0 1 1 299 358 C299 380 269 416 269 416 Z" fill="#1267D6"/>
+  <circle cx="269" cy="358" r="11" fill="#FFFFFF"/>
+  <rect x="158" y="424" width="256" height="76" rx="6" fill="#061A3C"/>
+  <text x="174" y="456" font-size="22" font-weight="700" fill="#FFFFFF">뱅크웨어글로벌</text>
+  <text x="174" y="484" font-size="17" fill="#9CCBFF">서소문로11길 19, B동 12층</text>
+  <path d="M40 26 L49 56 L40 50 L31 56 Z" fill="#061A3C"/>
+  <text x="40" y="77" text-anchor="middle" font-size="15" font-weight="700" fill="#061A3C">북</text>
+  <text x="20" y="686" font-size="15" fill="#3D526E">위치 안내용 약도이며 실제 거리와 다를 수 있습니다.</text>
+</svg>
