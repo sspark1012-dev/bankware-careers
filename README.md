@@ -1,8 +1,11 @@
 # Bankware Global International Careers
 
-뱅크웨어글로벌 글로벌 채용 홈페이지 시안입니다.
+뱅크웨어글로벌 글로벌 채용 홈페이지입니다.
 
-This is a draft website. Company approval is required before official release.
+International careers website for Bankware Global.
+
+- 한국어: https://sspark1012-dev.github.io/bankware-careers/
+- English: https://sspark1012-dev.github.io/bankware-careers/en.html
 
 | 파일 | 내용 |
 |---|---|
