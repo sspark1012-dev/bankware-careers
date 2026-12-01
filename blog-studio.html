@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 글을 만드는 도구 페이지라서 검색 결과에 나오지 않도록 설정했습니다. -->
+  <meta name="robots" content="noindex">
+  <title>블로그스튜디오 | 뱅크웨어글로벌</title>
+  <meta name="description" content="주제를 입력하면 블로그 글을 만들고 내 블로그 목록에 게시합니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="index.html">뱅크웨어글로벌 <span>글로벌 채용</span></a>
+    <nav aria-label="주요 메뉴"><a href="index.html#roles">채용</a><a href="index.html#process">전형 절차</a><a href="index.html#suites">제품</a><a href="index.html#architecture">기술</a><a href="index.html#clients">고객</a><a href="index.html#locations">거점</a><a href="index.html#about">회사</a><a href="index.html#visit">오시는 길</a><a href="blog-studio.html" aria-current="page">블로그스튜디오</a><a href="card-news.html">카드뉴스생성기</a></nav>
+    <a class="button small" href="https://careers.bankwareglobal.com/jobs" target="_blank" rel="noopener">채용공고 확인</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <span class="tag dark">자동 글쓰기</span>
+    <h1>블로그스튜디오</h1>
+    <p>주제를 입력하면 확인된 회사 자료로 블로그 글을 만들고, 내 블로그 목록에 자동으로 게시합니다. 다른 주제는 핵심 내용을 입력하면 글로 정리합니다.</p>
+  </div>
+</section>
+
+<div class="wrap studio">
+  <form class="panel" id="studio-form" novalidate>
+      <div class="field">
+        <label for="topic">주제</label>
+        <input type="text" id="topic" maxlength="60" placeholder="예: 코어뱅킹 현대화" autocomplete="off">
+      </div>
+      <div class="samples" id="samples" role="group" aria-label="추천 주제"></div>
+      <div class="field">
+        <label for="notes">핵심 내용(선택)</label>
+        <textarea id="notes" rows="5" maxlength="3000" aria-describedby="notes-help" placeholder="행사일: 12월 10일 오전 9시&#10;장소: 서울 본사"></textarea>
+        <p class="help" id="notes-help">비워 두면 회사 자료에서 찾습니다. 직접 쓰려면 한 줄에 하나씩, 두 줄 이상 입력하세요. 직접 입력하면 그 내용만 사용합니다.</p>
+      </div>
+      <div class="pair">
+        <div class="field"><label for="audience">읽는 사람</label><select id="audience"><option value="general">모든 독자</option><option value="customer">금융기관</option><option value="applicant">지원자</option></select></div>
+        <div class="field"><label for="length">글 길이</label><select id="length"><option value="3">짧게(3개 항목)</option><option value="5" selected>보통(5개 항목)</option><option value="7">길게(7개 항목)</option></select></div>
+      </div>
+      <label class="check" for="autopost"><input type="checkbox" id="autopost" checked><span>글을 만들면 블로그 목록에 자동으로 게시</span></label>
+      <button class="button" type="submit">블로그 글 만들기</button>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+  </form>
+
+  <div>
+    <div class="empty" id="empty"><h2>블로그 글이 여기에 표시됩니다</h2><p class="muted">주제를 입력하거나 추천 주제를 선택하세요.</p></div>
+    <section class="result" id="result" aria-label="만든 블로그 글" hidden>
+      <div class="bar"><div><span class="tag" id="state"></span> <span class="muted" id="count"></span></div><button class="button small" id="post" type="button">블로그 목록에 게시</button></div>
+      <p class="used" id="used"></p>
+      <div class="tools"><button class="tool" id="edit" type="button">글 수정</button><button class="tool" id="copy" type="button">글 복사</button><button class="tool" id="save-html" type="button">HTML 저장</button><button class="tool" id="save-md" type="button">Markdown 저장</button></div>
+      <div class="article" id="article"></div>
+      <textarea id="editor" aria-label="블로그 글 수정" hidden></textarea>
+    </section>
+  </div>
+</div>
+
+<section class="section tint" aria-labelledby="posts-title">
+  <div class="wrap">
+    <div class="bar"><h2 id="posts-title">내 블로그 목록</h2><span class="tag" id="posts-count">0개</span></div>
+    <p class="muted">이 브라우저에만 저장되며 다른 사람에게는 보이지 않습니다. 브라우저 데이터를 지우면 글도 함께 지워집니다. 네이버 블로그 같은 외부 블로그에는 자동으로 올라가지 않으니 ‘글 복사’를 눌러 붙여 넣으세요.</p>
+    <div class="posts" id="posts"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="brand">뱅크웨어글로벌</p>
+    <p>입력한 내용은 외부로 보내지 않습니다. 만든 내용은 사용하기 전에 사실과 표현을 확인해 주세요.</p>
+    <p><a href="index.html">채용 홈페이지로 돌아가기</a></p>
+  </div>
+</footer>
+
+<script src="studio-data.js"></script>
+<script src="studio-core.js"></script>
+<script src="blog-studio.js"></script>
+</body>
+</html>

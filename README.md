@@ -11,6 +11,9 @@ International careers website for Bankware Global.
 |---|---|
 | `index.html` | 한국어 페이지 |
 | `en.html` | English page |
+| `blog-studio.html`, `blog-studio.js` | 블로그스튜디오 |
+| `card-news.html`, `card-news.js` | 카드뉴스생성기 |
+| `studio-data.js`, `studio-core.js`, `studio.css` | 두 도구의 회사 자료, 공통 기능, 디자인 |
 | `style.css` | 공통 디자인 |
 | `images` | 사진과 약도 |
 

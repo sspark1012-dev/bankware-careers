@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 글을 만드는 도구 페이지라서 검색 결과에 나오지 않도록 설정했습니다. -->
+  <meta name="robots" content="noindex">
+  <title>카드뉴스생성기 | 뱅크웨어글로벌</title>
+  <meta name="description" content="주제를 입력하면 인스타그램용 카드뉴스 이미지를 만듭니다.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="index.html">뱅크웨어글로벌 <span>글로벌 채용</span></a>
+    <nav aria-label="주요 메뉴"><a href="index.html#roles">채용</a><a href="index.html#process">전형 절차</a><a href="index.html#suites">제품</a><a href="index.html#architecture">기술</a><a href="index.html#clients">고객</a><a href="index.html#locations">거점</a><a href="index.html#about">회사</a><a href="index.html#visit">오시는 길</a><a href="blog-studio.html">블로그스튜디오</a><a href="card-news.html" aria-current="page">카드뉴스생성기</a></nav>
+    <a class="button small" href="https://careers.bankwareglobal.com/jobs" target="_blank" rel="noopener">채용공고 확인</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="tool-hero">
+  <div class="wrap">
+    <span class="tag dark">인스타그램 카드뉴스</span>
+    <h1>카드뉴스생성기</h1>
+    <p>주제를 입력하면 확인된 회사 자료로 인스타그램용 이미지와 게시글을 만듭니다. 다른 주제는 핵심 내용을 입력하면 카드로 정리합니다.</p>
+  </div>
+</section>
+
+<div class="wrap studio">
+  <form class="panel" id="studio-form" novalidate>
+      <div class="field">
+        <label for="topic">주제</label>
+        <input type="text" id="topic" maxlength="60" placeholder="예: 코어뱅킹 현대화" autocomplete="off">
+      </div>
+      <div class="samples" id="samples" role="group" aria-label="추천 주제"></div>
+      <div class="field">
+        <label for="notes">핵심 내용(선택)</label>
+        <textarea id="notes" rows="5" maxlength="3000" aria-describedby="notes-help" placeholder="행사일: 12월 10일 오전 9시&#10;장소: 서울 본사"></textarea>
+        <p class="help" id="notes-help">비워 두면 회사 자료에서 찾습니다. 직접 쓰려면 한 줄에 하나씩, 두 줄 이상 입력하세요. 직접 입력하면 그 내용만 사용합니다.</p>
+      </div>
+      <div class="pair">
+        <div class="field"><label for="total">카드 수</label><select id="total"><option value="5">5장</option><option value="6">6장</option><option value="7" selected>7장</option><option value="8">8장</option></select></div>
+        <div class="field"><label for="theme">색상</label><select id="theme"><option value="navy">남색</option><option value="white">흰색</option><option value="blue">파란색</option></select></div>
+      </div>
+      <div class="field"><label for="size">이미지 크기</label><select id="size"><option value="1350">세로형 4:5 (1080×1350px)</option><option value="1080">정사각형 1:1 (1080×1080px)</option></select></div>
+      <button class="button" type="submit">카드뉴스 만들기</button>
+      <p class="message" id="message" role="status" aria-live="polite"></p>
+  </form>
+
+  <div>
+    <div class="empty" id="empty"><h2>카드뉴스가 여기에 표시됩니다</h2><p class="muted">주제를 입력하거나 추천 주제를 선택하세요.</p></div>
+    <section class="result" id="result" aria-label="만든 카드뉴스" hidden>
+      <div class="bar"><h2>카드뉴스 미리보기</h2><button class="button small" id="save-all" type="button">모두 저장(ZIP)</button></div>
+      <p class="used" id="used"></p>
+      <p class="muted">카드 아래에서 제목과 내용을 고치면 이미지와 게시글에 바로 반영됩니다. 인스타그램에는 자동으로 올라가지 않으니 이미지를 저장해 직접 올려 주세요.</p>
+      <div class="cards" id="cards"></div>
+      <div class="field">
+        <div class="bar"><label for="caption">인스타그램 게시글과 해시태그</label><button class="tool" id="copy" type="button">게시글 복사</button></div>
+        <textarea id="caption" rows="12"></textarea>
+        <p class="help">카드 내용을 고치면 게시글도 새로 만들어집니다. 게시글은 카드를 모두 고친 뒤에 수정하세요.</p>
+      </div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="brand">뱅크웨어글로벌</p>
+    <p>입력한 내용은 외부로 보내지 않습니다. 만든 내용은 사용하기 전에 사실과 표현을 확인해 주세요.</p>
+    <p><a href="index.html">채용 홈페이지로 돌아가기</a></p>
+  </div>
+</footer>
+
+<script src="studio-data.js"></script>
+<script src="studio-core.js"></script>
+<script src="card-news.js"></script>
+</body>
+</html>

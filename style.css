@@ -64,6 +64,7 @@ a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 3px; box-shado
 nav { display: flex; gap: 20px; margin-left: auto; }
 nav a { padding-block: 8px; color: var(--muted); font-size: 14px; font-weight: 500; text-decoration: none; white-space: nowrap; }
 nav a:hover { color: var(--link); }
+nav a[aria-current] { color: var(--link); font-weight: 700; }
 .langs { display: flex; padding: 4px; border-radius: 4px; background: #e5eeff; }
 .langs a { padding: 5px 8px; border-radius: 2px; font: 600 12px/16px var(--data); text-decoration: none; }
 .langs a[aria-current] { background: var(--white); color: var(--link); }
@@ -250,6 +251,12 @@ footer { padding-block: 64px; background: var(--tint); color: var(--muted); font
   .card { transition: box-shadow 0.15s; }
   .card:hover { box-shadow: 0 16px 36px -4px rgb(11 25 44 / 14%); }
 }
+/* 영어 메뉴는 길어서 항상 두 줄로 배치합니다. */
+html[lang="en"] { scroll-padding-top: 8rem; }
+html[lang="en"] .top-row { flex-wrap: wrap; gap: 8px 16px; padding-block: 12px; }
+html[lang="en"] .top .brand { margin-right: auto; }
+html[lang="en"] nav { order: 4; width: 100%; margin: 0; }
+
 @media (max-width: 1279px) {
   html { scroll-padding-top: 8rem; }
   .wrap { padding-inline: 32px; }
